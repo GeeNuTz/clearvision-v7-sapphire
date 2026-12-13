@@ -1,16 +1,26 @@
 # ClearVision V7 Sapphire
 
-ClearVision V7 Sapphire for Vencord, by the ClearVision Team.
+ClearVision V7 Sapphire for Vencord, by the ClearVision Team. Upstream file included for convenience.
 
 ## Install
 
-- Desktop (Vencord/Vesktop): [`main.css`](https://github.com/GeeNuTz/discord-themes/releases/latest/download/main.css)
-- Upstream: [ClearVision V7](https://clearvision.github.io/ClearVision-v7/main.css)
+- **Desktop** (Vencord / Vesktop): [ClearVision-v7-Sapphire.css](https://raw.githubusercontent.com/GeeNuTz/clearvision-v7-sapphire/main/ClearVision-v7-Sapphire.css)
 
-## Where this lives
+Paste the raw link into your client’s theme importer, or download the file and add it locally.
 
-The build is produced and released from the [`GeeNuTz/discord-themes`](https://github.com/GeeNuTz/discord-themes) monorepo; this repository is the per-theme home so the theme has its own description, README and issue tracker.
+## Palette
 
-## Credits
+| role | colour |
+|---|---|
+| accent | `#2780e6` |
+| background | `#0d0e12` |
 
-Palette and structure belong to their original authors; see the monorepo README.
+**Variants:** Vencord
+
+## Source
+
+Upstream: [ClearVision v7](https://github.com/ClearVision/ClearVision-v7). This repository mirrors the built file.
+
+## License
+
+See the licence of the original theme project; the built files are redistributed unchanged.
